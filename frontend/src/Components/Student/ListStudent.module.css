@@ -1,0 +1,118 @@
+/* Container general de las cards */
+.containerStudent {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px; /* Reduce el espacio entre tarjetas */
+    padding: 20px;
+    background-color: #f0f4f8; /* Fondo claro */
+}
+
+/* Estilos para cada card */
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: calc(25% - 15px); /* Cuatro columnas por fila */
+    min-width: 220px; /* Ancho mínimo reducido para más responsividad */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Cabecera de la card */
+.card_header {
+    background-color: #00AEEF; /* Celeste principal de la empresa */
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+}
+
+.profile_img {
+    border-radius: 50%;
+    border: 3px solid #fff;
+    width: 80px; /* Imagen más pequeña */
+    height: 80px;
+    object-fit: cover;
+}
+
+/* Contenido principal de la card */
+.card_body {
+    padding: 15px;
+    flex-grow: 1; /* Asegura que el contenido principal ocupe el espacio restante */
+    text-align: left;
+}
+
+.student_name {
+    margin: 0;
+    font-size: 1.4rem; /* Tamaño ligeramente reducido */
+    color: #333; /* Gris oscuro */
+}
+
+.student_info {
+    margin: 5px 0;
+    font-size: 0.95rem; /* Tamaño reducido */
+    color: #555;
+}
+
+/* Pie de la card */
+.card_footer {
+    padding: 10px 15px;
+    background-color: #00AEEF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Botón de registro */
+.btn_registro {
+    background-color: #fff;
+    color: #00AEEF;
+    border: 2px solid #00AEEF;
+    border-radius: 20px;
+    padding: 8px 16px; /* Botón ligeramente más compacto */
+    font-size: 0.95rem; /* Tamaño de texto reducido */
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.btn_registro:hover {
+    background-color: #9bc4d3;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Enlace */
+.a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
+    font-size: 1.1rem; /* Tamaño reducido */
+}
+
+/* Responsividad para pantallas medianas */
+@media (max-width: 1200px) {
+    .card {
+        width: calc(33.333% - 15px); /* Tres columnas en pantallas medianas */
+    }
+}
+
+/* Responsividad para pantallas más pequeñas */
+@media (max-width: 900px) {
+    .card {
+        width: calc(50% - 15px); /* Dos columnas en pantallas medianas */
+    }
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%; /* Una columna en pantallas pequeñas */
+    }
+}

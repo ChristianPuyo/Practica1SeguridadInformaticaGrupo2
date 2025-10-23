@@ -1,0 +1,141 @@
+@import "https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap";
+
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* Para evitar cualquier desbordamiento horizontal */
+}
+
+section {
+  background: #fff;
+}
+
+
+.container {
+  position: relative;
+  width: 100vw; /* Asegurar que ocupa todo el ancho de la ventana */
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar {
+  background-color: #0a67f2;
+  position: relative;
+  width: 100%; /* Asegurar que el header ocupa todo el ancho */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0; /* Eliminar el padding lateral */
+  border-bottom: solid 5px #111;
+}
+
+.logo {
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fff;
+  font-size: 1.8em;
+  text-decoration: none;
+}
+
+.insignia {
+  width: 80px;
+  height: 80px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  list-style: none;
+  flex-grow: 1; /* Asegurar que el ul ocupe todo el espacio disponible */
+}
+
+.navbar ul li {
+  margin: 0 15px;
+}
+
+.navbar ul li a {
+  cursor: pointer;
+  position: relative;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 8px 12px;
+  color: #fff;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  background: #fff;
+  color: #111;
+}
+
+.navbar ul li a.active {
+  background: #fff;
+  color: #111;
+}
+
+@media (max-width: 991px) {
+  .container {
+    padding: 10px 0; /* Mantener padding reducido en pantallas pequeñas */
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar {
+    padding: 10px 0;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar ul {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background: #fff;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    z-index: 1000;
+    padding: 10px 0;
+  }
+
+  .navbar ul li {
+    margin: 10px 0;
+  }
+
+  .navbar ul li a {
+    color: #333;
+    font-size: 1.2em;
+  }
+
+  .navbar ul li a:hover {
+    color: #f00;
+  }
+
+  .menuIcon {
+    display: block;
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+  }
+
+  .navbar.active ul {
+    display: flex;
+  }
+}

@@ -1,0 +1,58 @@
+.container{
+    margin-top: 80px;
+}
+.card {
+    margin-top: 130px;
+    display: inline-block;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px #777;
+    overflow: hidden;
+    width: 350px;
+    height: 400px;
+    text-align: center;
+    margin: 40px;
+}
+
+.card_header {
+    background-color: #111;
+    color: #fff;
+    padding: 20px;
+}
+
+.profile_img{
+    background-color: #777;
+    border-radius: 10%;
+    
+    
+    border: 3px solid #fff;
+}
+
+.card_body {
+    padding: 20px;
+    text-align: start;
+    height: 300px;
+}
+.card_footer{
+    
+   border-top: solid #111;
+  
+  
+    
+}
+
+.a{ 
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+.student_name {
+    margin: 0;
+    font-size: 25px;
+    color: #333;
+}
+
+.student_info {
+    margin: 10px 0;
+    color: #777;
+}
